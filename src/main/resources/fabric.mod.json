@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "caneharvester",
+  "version": "1.0.0",
+  "name": "Cane Harvester",
+  "description": "Automatycznie zbiera trzcinę cukrową, zostawiając dolny blok, żeby mogła odrosnąć.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.caneharvester.CaneHarvesterMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
